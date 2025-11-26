@@ -1,0 +1,34 @@
+:root {
+  --sidebar-width: 260px;
+  --sidebar-width-collapsed: 84px;
+  --radius-lg: 18px;
+  --radius-md: 14px;
+  --transition-base: 0.3s ease;
+}
+
+.theme-light {
+  --body-bg: #f7f8fc;
+  --surface-bg: #ffffff;
+  --text-primary: #1f2c45;
+  --text-muted: #8590ad;
+  --border-color: #e4e9f2;
+  --accent-primary: #6c63ff;
+  --accent-secondary: #68d0ff;
+  --card-bg: #ffffff;
+  --card-border: #ebeef5;
+  --shadow-soft: 0 18px 30px rgba(15, 23, 53, 0.08);
+}
+
+.theme-dark {
+  --body-bg: #111629;
+  --surface-bg: #151c32;
+  --text-primary: #f4f6ff;
+  --text-muted: #a9b4d6;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --accent-primary: #8579ff;
+  --accent-secondary: #4cc7ff;
+  --card-bg: #1d2542;
+  --card-border: rgba(255, 255, 255, 0.05);
+  --shadow-soft: 0 14px 24px rgba(5, 8, 20, 0.55);
+}
+
